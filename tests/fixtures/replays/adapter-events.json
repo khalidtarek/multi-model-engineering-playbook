@@ -1,0 +1,29 @@
+{
+  "contract_version": "1.0.0",
+  "replays": [
+    {
+      "id": "cli-success",
+      "events": [
+        {"type": "started", "adapter": "codex", "at": "2026-07-18T00:00:00Z"},
+        {"type": "session", "id": "sanitized-session"},
+        {"type": "tool", "name": "repository_read", "status": "allowed"},
+        {"type": "usage", "input_tokens": 100, "output_tokens": 50},
+        {"type": "result", "terminal_state": "succeeded"}
+      ]
+    },
+    {
+      "id": "api-rate-limit",
+      "events": [
+        {"type": "started", "adapter": "xai", "at": "2026-07-18T00:01:00Z"},
+        {"type": "rate_limited", "retryable": true}
+      ]
+    },
+    {
+      "id": "manual-interruption",
+      "events": [
+        {"type": "started", "adapter": "antigravity", "at": "2026-07-18T00:02:00Z"},
+        {"type": "interrupted", "terminal_state": "canceled"}
+      ]
+    }
+  ]
+}

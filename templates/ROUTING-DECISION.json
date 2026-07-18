@@ -1,0 +1,24 @@
+{
+  "contract_version": "1.0.0",
+  "task_id": "example-task",
+  "selected": "vendor/runtime-selected",
+  "reviewer": null,
+  "candidates": [
+    {
+      "model_key": "vendor/runtime-selected",
+      "score": 0.8,
+      "quality": 0.8,
+      "skill_fit": 0.8,
+      "predicted_acceptance": 0.8,
+      "expected_accepted_cost": 1.0,
+      "latency_score": 0.5,
+      "reliability": 0.9,
+      "exclusions": []
+    }
+  ],
+  "redundancy": {
+    "required": false,
+    "reasons": []
+  },
+  "explanation": "Selected after hard filters and balanced-value scoring."
+}

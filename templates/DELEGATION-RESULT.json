@@ -1,0 +1,94 @@
+{
+  "contract_version": "2.0.0",
+  "delegation_id": "<stable-id>",
+  "brief_version": "1.0.0",
+  "attempt": 1,
+  "terminal_state": "succeeded",
+  "implementer": {
+    "vendor": "<vendor>",
+    "product": "<coding-agent-or-api>",
+    "adapter_version": "<adapter-version>",
+    "runtime_version": "<runtime-version>",
+    "model": "<runtime-selected-model>"
+  },
+  "session": {
+    "id": "<session-id>",
+    "parent_id": null,
+    "resume_mode": "fresh",
+    "remote_task_id": null,
+    "remote_context_id": null
+  },
+  "repository": {
+    "start_revision": "<revision>",
+    "end_revision": "<revision-or-working-tree-id>",
+    "dirty_at_start": false
+  },
+  "routing": {
+    "decision_id": "routing-example",
+    "selected_model_key": "vendor/runtime-selected",
+    "reviewer_model_key": null,
+    "policy_version": "1.0.0",
+    "explanation": "Selected after hard filters and balanced-value scoring."
+  },
+  "permissions": {
+    "requested": {
+      "filesystem": "workspace-write",
+      "shell": "ask",
+      "network": "deny",
+      "credentials": "deny",
+      "external_writes": "deny",
+      "destructive_actions": "deny",
+      "landing": "deny"
+    },
+    "enforcement": {
+      "mechanism": "<sandbox-rules-container-or-caller-policy>",
+      "filesystem": "unknown",
+      "shell": "unknown",
+      "network": "unknown",
+      "external_writes": "unknown"
+    },
+    "exceptions": []
+  },
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached_tokens": 0,
+    "retries": 0,
+    "latency_ms": 0
+  },
+  "cost": {
+    "actual_marginal_usd": 0.0,
+    "estimated": true,
+    "quota_units": 0,
+    "currency": "USD",
+    "pricing_verified_at": "2026-07-18T00:00:00Z"
+  },
+  "started_at": "2026-01-01T00:00:00Z",
+  "finished_at": "2026-01-01T00:05:00Z",
+  "touched_files": [
+    {
+      "path": "src/example.ext",
+      "action": "modified",
+      "summary": "Implemented the frozen behavior."
+    }
+  ],
+  "proof": [
+    {
+      "command": "<project-pinned-focused-command>",
+      "exit_code": 0,
+      "status": "passed",
+      "output_summary": "Focused gate passed; full output stored with the run."
+    }
+  ],
+  "review": {
+    "independent": true,
+    "reviewer": "not-yet-run",
+    "deterministic_status": "not-run",
+    "rubric_total": null,
+    "verdict": "pending"
+  },
+  "deviations": [],
+  "failure": null,
+  "summary": "Implementation is ready for independent review; it is not accepted or landed.",
+  "next_action": "Reviewer validates the diff and reruns acceptance proof."
+}

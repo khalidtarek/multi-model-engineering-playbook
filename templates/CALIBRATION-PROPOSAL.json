@@ -1,0 +1,13 @@
+{
+  "contract_version": "1.0.0",
+  "proposal_id": "calibration-example",
+  "changes": [],
+  "evidence": {
+    "verified": 0,
+    "acceptance_rate": 0.0,
+    "first_pass_rate": 0.0,
+    "severe_findings": 0
+  },
+  "owner_approval_required": true,
+  "status": "insufficient-evidence"
+}

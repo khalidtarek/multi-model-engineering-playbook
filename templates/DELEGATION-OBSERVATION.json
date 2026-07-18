@@ -1,0 +1,17 @@
+{
+  "contract_version": "1.0.0",
+  "task_id": "example-task",
+  "model_key": "vendor/runtime-selected",
+  "verified": true,
+  "outcome": "accepted",
+  "first_pass": true,
+  "severe_finding": false,
+  "cost": {
+    "actual_marginal_usd": 0.5,
+    "estimated": false,
+    "quota_units": 0
+  },
+  "latency_ms": 30000,
+  "attribution": "model",
+  "user_observation": "Completed the bounded task with verified proof."
+}

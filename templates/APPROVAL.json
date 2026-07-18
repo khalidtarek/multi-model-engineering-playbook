@@ -1,0 +1,13 @@
+{
+  "contract_version": "1.0.0",
+  "approval_id": "approval-example",
+  "owner": "human-owner",
+  "action": "live-evaluation",
+  "scope": {
+    "fixtures_only": true,
+    "external_writes": false,
+    "max_cost_usd": 1.0
+  },
+  "issued_at": "2026-07-18T00:00:00Z",
+  "expires_at": "2026-07-19T00:00:00Z"
+}

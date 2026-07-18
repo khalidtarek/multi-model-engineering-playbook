@@ -1,0 +1,160 @@
+{
+  "contract_version": "1.0.0",
+  "models": [
+    {
+      "key": "alpha/economical",
+      "vendor": "Alpha",
+      "product": "Offline Fake",
+      "model": "economical",
+      "adapter": "fake",
+      "enabled": true,
+      "installed": true,
+      "authenticated": true,
+      "available": true,
+      "capabilities": {
+        "context_tokens": 32000,
+        "modalities": ["text"],
+        "tools": ["repository_read", "repository_write", "shell"],
+        "permissions": ["repository_read", "repository_write", "shell"],
+        "data_classes": ["public"]
+      },
+      "skills": {
+        "implementation": {"score": 82, "confidence": 0.9, "evidence": "offline fixtures"},
+        "debugging": {"score": 80, "confidence": 0.9, "evidence": "offline fixtures"},
+        "test_design": {"score": 80, "confidence": 0.9, "evidence": "offline fixtures"},
+        "documentation": {"score": 88, "confidence": 0.9, "evidence": "offline fixtures"},
+        "tool_use": {"score": 85, "confidence": 0.9, "evidence": "offline fixtures"},
+        "security": {"score": 55, "confidence": 0.8, "evidence": "offline fixtures"},
+        "architecture": {"score": 60, "confidence": 0.8, "evidence": "offline fixtures"},
+        "reasoning": {"score": 72, "confidence": 0.9, "evidence": "offline fixtures"},
+        "research": {"score": 70, "confidence": 0.9, "evidence": "offline fixtures"},
+        "review": {"score": 70, "confidence": 0.9, "evidence": "offline fixtures"},
+        "structured_output": {"score": 85, "confidence": 0.9, "evidence": "offline fixtures"},
+        "long_context": {"score": 60, "confidence": 0.9, "evidence": "offline fixtures"}
+      },
+      "billing": {
+        "mode": "simulated",
+        "estimated_run_usd": 0.1,
+        "estimated_review_usd": 0.05,
+        "quota_remaining": 100,
+        "pricing_source": "offline fixture",
+        "verified_at": "2026-07-18T00:00:00Z"
+      },
+      "metrics": {
+        "acceptance": {
+          "global": {"accepted": 36, "total": 40},
+          "implementation": {"accepted": 18, "total": 20},
+          "debugging": {"accepted": 18, "total": 20},
+          "documentation": {"accepted": 19, "total": 20},
+          "testing": {"accepted": 17, "total": 20}
+        },
+        "latency_ms": 10000,
+        "retry_rate": 0.08,
+        "reliability": 0.92
+      }
+    },
+    {
+      "key": "beta/balanced",
+      "vendor": "Beta",
+      "product": "Offline Fake",
+      "model": "balanced",
+      "adapter": "fake",
+      "enabled": true,
+      "installed": true,
+      "authenticated": true,
+      "available": true,
+      "capabilities": {
+        "context_tokens": 200000,
+        "modalities": ["text"],
+        "tools": ["repository_read", "repository_write", "shell"],
+        "permissions": ["repository_read", "repository_write", "shell"],
+        "data_classes": ["public"]
+      },
+      "skills": {
+        "implementation": {"score": 91, "confidence": 0.95, "evidence": "offline fixtures"},
+        "debugging": {"score": 90, "confidence": 0.95, "evidence": "offline fixtures"},
+        "test_design": {"score": 91, "confidence": 0.95, "evidence": "offline fixtures"},
+        "documentation": {"score": 84, "confidence": 0.95, "evidence": "offline fixtures"},
+        "tool_use": {"score": 90, "confidence": 0.95, "evidence": "offline fixtures"},
+        "security": {"score": 88, "confidence": 0.95, "evidence": "offline fixtures"},
+        "architecture": {"score": 91, "confidence": 0.95, "evidence": "offline fixtures"},
+        "reasoning": {"score": 92, "confidence": 0.95, "evidence": "offline fixtures"},
+        "research": {"score": 90, "confidence": 0.95, "evidence": "offline fixtures"},
+        "review": {"score": 92, "confidence": 0.95, "evidence": "offline fixtures"},
+        "structured_output": {"score": 92, "confidence": 0.95, "evidence": "offline fixtures"},
+        "long_context": {"score": 94, "confidence": 0.95, "evidence": "offline fixtures"}
+      },
+      "billing": {
+        "mode": "simulated",
+        "estimated_run_usd": 0.8,
+        "estimated_review_usd": 0.25,
+        "quota_remaining": 100,
+        "pricing_source": "offline fixture",
+        "verified_at": "2026-07-18T00:00:00Z"
+      },
+      "metrics": {
+        "acceptance": {
+          "global": {"accepted": 58, "total": 60},
+          "implementation": {"accepted": 29, "total": 30},
+          "architecture": {"accepted": 29, "total": 30},
+          "research": {"accepted": 29, "total": 30},
+          "code_review": {"accepted": 29, "total": 30}
+        },
+        "latency_ms": 35000,
+        "retry_rate": 0.03,
+        "reliability": 0.97
+      }
+    },
+    {
+      "key": "gamma/security-specialist",
+      "vendor": "Gamma",
+      "product": "Offline Fake",
+      "model": "security-specialist",
+      "adapter": "fake",
+      "enabled": true,
+      "installed": true,
+      "authenticated": true,
+      "available": true,
+      "capabilities": {
+        "context_tokens": 120000,
+        "modalities": ["text"],
+        "tools": ["repository_read", "repository_write", "shell"],
+        "permissions": ["repository_read", "repository_write", "shell"],
+        "data_classes": ["public"]
+      },
+      "skills": {
+        "implementation": {"score": 86, "confidence": 0.98, "evidence": "offline fixtures"},
+        "debugging": {"score": 90, "confidence": 0.98, "evidence": "offline fixtures"},
+        "test_design": {"score": 93, "confidence": 0.98, "evidence": "offline fixtures"},
+        "documentation": {"score": 75, "confidence": 0.98, "evidence": "offline fixtures"},
+        "tool_use": {"score": 90, "confidence": 0.98, "evidence": "offline fixtures"},
+        "security": {"score": 99, "confidence": 0.98, "evidence": "offline fixtures"},
+        "architecture": {"score": 93, "confidence": 0.98, "evidence": "offline fixtures"},
+        "reasoning": {"score": 95, "confidence": 0.98, "evidence": "offline fixtures"},
+        "research": {"score": 90, "confidence": 0.98, "evidence": "offline fixtures"},
+        "review": {"score": 98, "confidence": 0.98, "evidence": "offline fixtures"},
+        "structured_output": {"score": 90, "confidence": 0.98, "evidence": "offline fixtures"},
+        "long_context": {"score": 88, "confidence": 0.98, "evidence": "offline fixtures"}
+      },
+      "billing": {
+        "mode": "simulated",
+        "estimated_run_usd": 1.4,
+        "estimated_review_usd": 0.35,
+        "quota_remaining": 100,
+        "pricing_source": "offline fixture",
+        "verified_at": "2026-07-18T00:00:00Z"
+      },
+      "metrics": {
+        "acceptance": {
+          "global": {"accepted": 78, "total": 80},
+          "security_review": {"accepted": 39, "total": 40},
+          "architecture": {"accepted": 38, "total": 40},
+          "debugging": {"accepted": 38, "total": 40}
+        },
+        "latency_ms": 50000,
+        "retry_rate": 0.02,
+        "reliability": 0.99
+      }
+    }
+  ]
+}

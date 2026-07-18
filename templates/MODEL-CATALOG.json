@@ -1,0 +1,244 @@
+{
+  "contract_version": "1.0.0",
+  "last_verified": "2026-07-18",
+  "models": [
+    {
+      "key": "openai/runtime-selected",
+      "vendor": "OpenAI",
+      "product": "Codex",
+      "model": "runtime-selected",
+      "adapter": "codex",
+      "enabled": false,
+      "installed": false,
+      "authenticated": false,
+      "available": false,
+      "capabilities": {
+        "context_tokens": 0,
+        "modalities": ["text"],
+        "tools": [],
+        "permissions": [],
+        "data_classes": ["public"]
+      },
+      "skills": {},
+      "weaknesses": ["Unqualified until locally observed and verified"],
+      "billing": {
+        "mode": "unknown",
+        "estimated_run_usd": 0.0,
+        "estimated_review_usd": 0.0,
+        "quota_remaining": 0,
+        "pricing_source": "official runtime or pricing documentation",
+        "verified_at": "2026-07-18T00:00:00Z"
+      },
+      "metrics": {
+        "acceptance": {"global": {"accepted": 0, "total": 0}},
+        "latency_ms": 60000,
+        "retry_rate": 0.0,
+        "reliability": 0.5
+      }
+    },
+    {
+      "key": "anthropic/runtime-selected",
+      "vendor": "Anthropic",
+      "product": "Claude Code",
+      "model": "runtime-selected",
+      "adapter": "claude",
+      "enabled": false,
+      "installed": false,
+      "authenticated": false,
+      "available": false,
+      "capabilities": {
+        "context_tokens": 0,
+        "modalities": ["text"],
+        "tools": [],
+        "permissions": [],
+        "data_classes": ["public"]
+      },
+      "skills": {},
+      "weaknesses": ["Unqualified until locally observed and verified"],
+      "billing": {
+        "mode": "unknown",
+        "estimated_run_usd": 0.0,
+        "estimated_review_usd": 0.0,
+        "quota_remaining": 0,
+        "pricing_source": "official runtime or pricing documentation",
+        "verified_at": "2026-07-18T00:00:00Z"
+      },
+      "metrics": {
+        "acceptance": {"global": {"accepted": 0, "total": 0}},
+        "latency_ms": 60000,
+        "retry_rate": 0.0,
+        "reliability": 0.5
+      }
+    },
+    {
+      "key": "opencode/runtime-selected",
+      "vendor": "OpenCode",
+      "product": "OpenCode",
+      "model": "runtime-selected",
+      "adapter": "opencode",
+      "enabled": false,
+      "installed": false,
+      "authenticated": false,
+      "available": false,
+      "capabilities": {
+        "context_tokens": 0,
+        "modalities": ["text"],
+        "tools": [],
+        "permissions": [],
+        "data_classes": ["public"]
+      },
+      "skills": {},
+      "weaknesses": ["Underlying provider must be qualified separately"],
+      "billing": {
+        "mode": "unknown",
+        "estimated_run_usd": 0.0,
+        "estimated_review_usd": 0.0,
+        "quota_remaining": 0,
+        "pricing_source": "configured provider",
+        "verified_at": "2026-07-18T00:00:00Z"
+      },
+      "metrics": {
+        "acceptance": {"global": {"accepted": 0, "total": 0}},
+        "latency_ms": 60000,
+        "retry_rate": 0.0,
+        "reliability": 0.5
+      }
+    },
+    {
+      "key": "moonshot/runtime-selected",
+      "vendor": "Moonshot AI",
+      "product": "Kimi Code CLI",
+      "model": "runtime-selected",
+      "adapter": "kimi",
+      "enabled": false,
+      "installed": false,
+      "authenticated": false,
+      "available": false,
+      "capabilities": {
+        "context_tokens": 0,
+        "modalities": ["text"],
+        "tools": [],
+        "permissions": [],
+        "data_classes": ["public"]
+      },
+      "skills": {},
+      "weaknesses": ["Unqualified until locally observed and verified"],
+      "billing": {
+        "mode": "unknown",
+        "estimated_run_usd": 0.0,
+        "estimated_review_usd": 0.0,
+        "quota_remaining": 0,
+        "pricing_source": "official runtime or pricing documentation",
+        "verified_at": "2026-07-18T00:00:00Z"
+      },
+      "metrics": {
+        "acceptance": {"global": {"accepted": 0, "total": 0}},
+        "latency_ms": 60000,
+        "retry_rate": 0.0,
+        "reliability": 0.5
+      }
+    },
+    {
+      "key": "xai/runtime-selected",
+      "vendor": "xAI",
+      "product": "Grok API",
+      "model": "runtime-selected",
+      "adapter": "xai",
+      "enabled": false,
+      "installed": true,
+      "authenticated": false,
+      "available": false,
+      "capabilities": {
+        "context_tokens": 0,
+        "modalities": ["text"],
+        "tools": [],
+        "permissions": [],
+        "data_classes": ["public"]
+      },
+      "skills": {},
+      "weaknesses": ["Local tool safety is the orchestrator's responsibility"],
+      "billing": {
+        "mode": "api",
+        "estimated_run_usd": 0.0,
+        "estimated_review_usd": 0.0,
+        "quota_remaining": 0,
+        "pricing_source": "official xAI model and pricing API",
+        "verified_at": "2026-07-18T00:00:00Z"
+      },
+      "metrics": {
+        "acceptance": {"global": {"accepted": 0, "total": 0}},
+        "latency_ms": 60000,
+        "retry_rate": 0.0,
+        "reliability": 0.5
+      }
+    },
+    {
+      "key": "google/gemini-runtime-selected",
+      "vendor": "Google",
+      "product": "Gemini API",
+      "model": "runtime-selected",
+      "adapter": "gemini",
+      "enabled": false,
+      "installed": true,
+      "authenticated": false,
+      "available": false,
+      "capabilities": {
+        "context_tokens": 0,
+        "modalities": ["text"],
+        "tools": [],
+        "permissions": [],
+        "data_classes": ["public"]
+      },
+      "skills": {},
+      "weaknesses": ["Local tool safety is the orchestrator's responsibility"],
+      "billing": {
+        "mode": "api",
+        "estimated_run_usd": 0.0,
+        "estimated_review_usd": 0.0,
+        "quota_remaining": 0,
+        "pricing_source": "official Gemini models and pricing API",
+        "verified_at": "2026-07-18T00:00:00Z"
+      },
+      "metrics": {
+        "acceptance": {"global": {"accepted": 0, "total": 0}},
+        "latency_ms": 60000,
+        "retry_rate": 0.0,
+        "reliability": 0.5
+      }
+    },
+    {
+      "key": "google/antigravity-manual",
+      "vendor": "Google",
+      "product": "Antigravity",
+      "model": "runtime-selected",
+      "adapter": "antigravity",
+      "enabled": false,
+      "installed": true,
+      "authenticated": false,
+      "available": false,
+      "capabilities": {
+        "context_tokens": 0,
+        "modalities": ["text"],
+        "tools": [],
+        "permissions": [],
+        "data_classes": ["public"]
+      },
+      "skills": {},
+      "weaknesses": ["Manual bridge has no portable unattended resume guarantee"],
+      "billing": {
+        "mode": "unknown",
+        "estimated_run_usd": 0.0,
+        "estimated_review_usd": 0.0,
+        "quota_remaining": 0,
+        "pricing_source": "selected Antigravity runtime",
+        "verified_at": "2026-07-18T00:00:00Z"
+      },
+      "metrics": {
+        "acceptance": {"global": {"accepted": 0, "total": 0}},
+        "latency_ms": 60000,
+        "retry_rate": 0.0,
+        "reliability": 0.5
+      }
+    }
+  ]
+}

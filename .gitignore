@@ -1,0 +1,5 @@
+# Publication workspace; never include in the public package.
+local/
+.delegation/
+__pycache__/
+*.pyc
